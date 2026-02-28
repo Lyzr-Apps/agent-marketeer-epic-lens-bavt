@@ -1,0 +1,72 @@
+{
+  "app_name": "Marketing Command Center",
+  "architecture_pattern": "Manager-Subagent + Independent Image Agent (Hybrid)",
+  "agents": {
+    "marketing_coordinator": {
+      "agent_id": "69a2781df18a4f26754c8ab2",
+      "name": "Marketing Coordinator",
+      "type": "manager",
+      "node_id": "manager_agent",
+      "provider": "OpenAI",
+      "model": "gpt-5.1",
+      "managed_agents": [
+        "69a278028e6d0e51fd5cd331",
+        "69a2780399680de146f8c185"
+      ],
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    "seo_analyst_agent": {
+      "agent_id": "69a278028e6d0e51fd5cd331",
+      "name": "SEO Analyst Agent",
+      "type": "sub-agent",
+      "node_id": "seo_agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    "content_writer_agent": {
+      "agent_id": "69a2780399680de146f8c185",
+      "name": "Content Writer Agent",
+      "type": "sub-agent",
+      "node_id": "writer_agent",
+      "provider": "OpenAI",
+      "model": "gpt-5.2",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    "graphic_designer_agent": {
+      "agent_id": "69a2782e8e6d0e51fd5cd333",
+      "name": "Graphic Designer Agent",
+      "type": "independent",
+      "node_id": "designer_agent",
+      "provider": "Google",
+      "model": "gemini-2.5-pro",
+      "capabilities": {
+        "image_output": true,
+        "image_output_config": {
+          "model": "dall-e-3",
+          "credential_id": "lyzr_openai"
+        },
+        "voice": false,
+        "file_output": false
+      }
+    }
+  },
+  "response_schemas": {
+    "seo_analyst_agent": "response_schemas/seo_analyst_agent_response.json",
+    "content_writer_agent": "response_schemas/content_writer_agent_response.json",
+    "marketing_coordinator": "response_schemas/marketing_coordinator_response.json",
+    "graphic_designer_agent": "response_schemas/graphic_designer_agent_response.json"
+  }
+}

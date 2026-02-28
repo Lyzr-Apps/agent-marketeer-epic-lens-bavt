@@ -1,0 +1,114 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "69a2781df18a4f26754c8ab2",
+  "description": "Coordinates SEO analysis and content writing sub-agents, routes the campaign brief to each specialist, and aggregates all text outputs into a unified content package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "string",
+          "search_volume": "string",
+          "difficulty": "string",
+          "intent": "string"
+        }
+      ],
+      "long_tail_keywords": [
+        "string"
+      ],
+      "meta_descriptions": [
+        {
+          "page_type": "string",
+          "description": "string"
+        }
+      ],
+      "competitor_gaps": [
+        "string"
+      ],
+      "keyword_density_target": "string"
+    },
+    "blog_post": {
+      "title": "string",
+      "content": "string",
+      "word_count": "string",
+      "keywords_used": [
+        "string"
+      ]
+    },
+    "social_media": {
+      "twitter": "string",
+      "linkedin": "string",
+      "instagram": "string",
+      "facebook": "string"
+    },
+    "landing_page": {
+      "headline": "string",
+      "subheadline": "string",
+      "benefits": [
+        {
+          "title": "string",
+          "description": "string"
+        }
+      ],
+      "cta_text": "string",
+      "cta_description": "string"
+    },
+    "tone_applied": "string",
+    "campaign_summary": "string"
+  },
+  "example_response": {
+    "seo_analysis": {
+      "primary_keywords": [
+        {
+          "keyword": "sample string",
+          "search_volume": "sample string",
+          "difficulty": "sample string",
+          "intent": "sample string"
+        }
+      ],
+      "long_tail_keywords": [
+        "sample string"
+      ],
+      "meta_descriptions": [
+        {
+          "page_type": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "competitor_gaps": [
+        "sample string"
+      ],
+      "keyword_density_target": "sample string"
+    },
+    "blog_post": {
+      "title": "sample string",
+      "content": "sample string",
+      "word_count": "sample string",
+      "keywords_used": [
+        "sample string"
+      ]
+    },
+    "social_media": {
+      "twitter": "sample string",
+      "linkedin": "sample string",
+      "instagram": "sample string",
+      "facebook": "sample string"
+    },
+    "landing_page": {
+      "headline": "sample string",
+      "subheadline": "sample string",
+      "benefits": [
+        {
+          "title": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "cta_text": "sample string",
+      "cta_description": "sample string"
+    },
+    "tone_applied": "sample string",
+    "campaign_summary": "sample string"
+  }
+}

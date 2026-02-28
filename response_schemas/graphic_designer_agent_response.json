@@ -1,0 +1,28 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "69a2782e8e6d0e51fd5cd333",
+  "description": "Generates visual assets (social media graphics, blog hero images, banner images) based on the content theme and brief provided",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_description": "string",
+    "alt_text": "string",
+    "suggested_usage": "string",
+    "design_notes": "string"
+  },
+  "example_response": {
+    "image_description": "sample string",
+    "alt_text": "sample string",
+    "suggested_usage": "sample string",
+    "design_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
